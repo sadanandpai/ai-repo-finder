@@ -9,10 +9,10 @@
       "owner": "bytedance",
       "name": "deer-flow",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4158466?v=4",
-      "stars": 86665,
-      "forks": 12325,
+      "stars": 86695,
+      "forks": 12340,
       "createdAt": "2025-05-07T02:50:19Z",
-      "updatedAt": "2026-12-21T09:12:16Z"
+      "updatedAt": "2026-12-22T08:58:10Z"
     },
     {
       "slug": "mastra-ai/mastra",
@@ -22,10 +22,10 @@
       "owner": "mastra-ai",
       "name": "mastra",
       "avatarUrl": "https://avatars.githubusercontent.com/u/149120496?v=4",
-      "stars": 30313,
-      "forks": 3253,
+      "stars": 30330,
+      "forks": 3257,
       "createdAt": "2024-08-06T20:44:31Z",
-      "updatedAt": "2026-12-21T09:19:12Z"
+      "updatedAt": "2026-12-22T08:53:53Z"
     },
     {
       "slug": "vercel/ai",
@@ -35,10 +35,10 @@
       "owner": "vercel",
       "name": "ai",
       "avatarUrl": "https://avatars.githubusercontent.com/u/14985020?v=4",
-      "stars": 28673,
-      "forks": 6001,
+      "stars": 28684,
+      "forks": 6020,
       "createdAt": "2023-05-23T15:04:08Z",
-      "updatedAt": "2026-12-21T09:12:28Z"
+      "updatedAt": "2026-12-22T07:30:32Z"
     },
     {
       "slug": "ag-ui-protocol/ag-ui",
@@ -48,10 +48,10 @@
       "owner": "ag-ui-protocol",
       "name": "ag-ui",
       "avatarUrl": "https://avatars.githubusercontent.com/u/209775067?v=4",
-      "stars": 23586,
-      "forks": 2076,
+      "stars": 23722,
+      "forks": 2007,
       "createdAt": "2025-05-07T12:49:37Z",
-      "updatedAt": "2026-12-21T09:28:58Z"
+      "updatedAt": "2026-12-22T09:03:05Z"
     },
     {
       "slug": "affaan-m/ECC",
@@ -61,10 +61,10 @@
       "owner": "affaan-m",
       "name": "ECC",
       "avatarUrl": "https://avatars.githubusercontent.com/u/124439313?v=4",
-      "stars": 325935,
-      "forks": 47633,
+      "stars": 326522,
+      "forks": 47673,
       "createdAt": "2026-01-18T00:51:51Z",
-      "updatedAt": "2026-12-21T09:30:13Z"
+      "updatedAt": "2026-12-22T09:26:39Z"
     },
     {
       "slug": "n8n-io/n8n",
@@ -74,10 +74,10 @@
       "owner": "n8n-io",
       "name": "n8n",
       "avatarUrl": "https://avatars.githubusercontent.com/u/45487711?v=4",
-      "stars": 214821,
-      "forks": 61918,
+      "stars": 214936,
+      "forks": 61925,
       "createdAt": "2019-06-22T09:24:21Z",
-      "updatedAt": "2026-12-21T09:06:41Z"
+      "updatedAt": "2026-12-22T09:20:15Z"
     },
     {
       "slug": "deepseek-ai/deepseek-harness",
@@ -87,10 +87,10 @@
       "owner": "deepseek-ai",
       "name": "deepseek-harness",
       "avatarUrl": "https://avatars.githubusercontent.com/u/148330874?v=4",
-      "stars": 298136,
-      "forks": 37569,
+      "stars": 298568,
+      "forks": 37639,
       "createdAt": "2026-08-13T11:56:32Z",
-      "updatedAt": "2026-12-21T09:31:40Z"
+      "updatedAt": "2026-12-22T09:28:05Z"
     },
     {
       "slug": "langflow-ai/langflow",
@@ -100,10 +100,10 @@
       "owner": "langflow-ai",
       "name": "langflow",
       "avatarUrl": "https://avatars.githubusercontent.com/u/85702467?v=4",
-      "stars": 157407,
+      "stars": 157424,
       "forks": 10531,
       "createdAt": "2023-02-08T22:28:03Z",
-      "updatedAt": "2026-12-21T07:49:26Z"
+      "updatedAt": "2026-12-22T09:17:40Z"
     },
     {
       "slug": "langgenius/dify",
@@ -113,10 +113,10 @@
       "owner": "langgenius",
       "name": "dify",
       "avatarUrl": "https://avatars.githubusercontent.com/u/127165244?v=4",
-      "stars": 163440,
-      "forks": 25914,
+      "stars": 163520,
+      "forks": 25935,
       "createdAt": "2023-04-12T07:40:24Z",
-      "updatedAt": "2026-12-21T09:19:56Z"
+      "updatedAt": "2026-12-22T09:18:23Z"
     },
     {
       "slug": "langchain-ai/langchain",
@@ -126,10 +126,10 @@
       "owner": "langchain-ai",
       "name": "langchain",
       "avatarUrl": "https://avatars.githubusercontent.com/u/126733545?v=4",
-      "stars": 151019,
-      "forks": 25352,
+      "stars": 151074,
+      "forks": 25379,
       "createdAt": "2022-10-17T02:58:36Z",
-      "updatedAt": "2026-12-21T09:25:42Z"
+      "updatedAt": "2026-12-22T09:09:49Z"
     },
     {
       "slug": "FoundationAgents/MetaGPT",
@@ -139,10 +139,10 @@
       "owner": "FoundationAgents",
       "name": "MetaGPT",
       "avatarUrl": "https://avatars.githubusercontent.com/u/198047230?v=4",
-      "stars": 71827,
-      "forks": 9172,
+      "stars": 71840,
+      "forks": 9176,
       "createdAt": "2023-06-30T09:04:55Z",
-      "updatedAt": "2026-12-21T09:19:49Z"
+      "updatedAt": "2026-12-22T07:22:06Z"
     },
     {
       "slug": "ruvnet/ruflo",
@@ -152,10 +152,10 @@
       "owner": "ruvnet",
       "name": "ruflo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2934394?v=4",
-      "stars": 84849,
-      "forks": 9978,
+      "stars": 84913,
+      "forks": 9984,
       "createdAt": "2025-06-02T21:24:20Z",
-      "updatedAt": "2026-12-21T09:29:28Z"
+      "updatedAt": "2026-12-22T09:26:09Z"
     },
     {
       "slug": "microsoft/autogen",
@@ -165,10 +165,10 @@
       "owner": "microsoft",
       "name": "autogen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
-      "stars": 62013,
-      "forks": 9471,
+      "stars": 62038,
+      "forks": 9477,
       "createdAt": "2023-08-18T11:43:45Z",
-      "updatedAt": "2026-12-21T09:18:20Z"
+      "updatedAt": "2026-12-22T09:18:40Z"
     },
     {
       "slug": "crewAIInc/crewAI",
@@ -178,10 +178,10 @@
       "owner": "crewAIInc",
       "name": "crewAI",
       "avatarUrl": "https://avatars.githubusercontent.com/u/170677839?v=4",
-      "stars": 62098,
-      "forks": 9597,
+      "stars": 62126,
+      "forks": 9616,
       "createdAt": "2023-10-27T03:26:59Z",
-      "updatedAt": "2026-12-21T08:30:38Z"
+      "updatedAt": "2026-12-22T09:05:26Z"
     },
     {
       "slug": "BerriAI/litellm",
@@ -191,10 +191,10 @@
       "owner": "BerriAI",
       "name": "litellm",
       "avatarUrl": "https://avatars.githubusercontent.com/u/121462774?v=4",
-      "stars": 65430,
-      "forks": 14255,
+      "stars": 65504,
+      "forks": 14289,
       "createdAt": "2023-07-27T00:09:52Z",
-      "updatedAt": "2026-12-21T09:04:20Z"
+      "updatedAt": "2026-12-22T09:18:02Z"
     },
     {
       "slug": "diegosouzapw/OmniRoute",
@@ -204,10 +204,10 @@
       "owner": "diegosouzapw",
       "name": "OmniRoute",
       "avatarUrl": "https://avatars.githubusercontent.com/u/320819803?v=4",
-      "stars": 95338,
-      "forks": 15228,
+      "stars": 95549,
+      "forks": 15284,
       "createdAt": "2026-02-13T12:38:31Z",
-      "updatedAt": "2026-12-21T09:29:41Z"
+      "updatedAt": "2026-12-22T09:28:31Z"
     },
     {
       "slug": "run-llama/llama_index",
@@ -217,10 +217,10 @@
       "owner": "run-llama",
       "name": "llama_index",
       "avatarUrl": "https://avatars.githubusercontent.com/u/130722866?v=4",
-      "stars": 53321,
-      "forks": 8871,
+      "stars": 53351,
+      "forks": 8891,
       "createdAt": "2022-11-02T04:24:54Z",
-      "updatedAt": "2026-12-21T09:18:42Z"
+      "updatedAt": "2026-12-22T08:49:15Z"
     },
     {
       "slug": "agno-agi/agno",
@@ -230,10 +230,10 @@
       "owner": "agno-agi",
       "name": "agno",
       "avatarUrl": "https://avatars.githubusercontent.com/u/104874993?v=4",
-      "stars": 43570,
-      "forks": 6483,
+      "stars": 43578,
+      "forks": 6485,
       "createdAt": "2022-05-04T15:23:02Z",
-      "updatedAt": "2026-12-21T09:18:54Z"
+      "updatedAt": "2026-12-22T08:48:59Z"
     },
     {
       "slug": "langchain-ai/langgraph",
@@ -243,10 +243,10 @@
       "owner": "langchain-ai",
       "name": "langgraph",
       "avatarUrl": "https://avatars.githubusercontent.com/u/126733545?v=4",
-      "stars": 46588,
-      "forks": 8130,
+      "stars": 46633,
+      "forks": 8142,
       "createdAt": "2023-08-09T18:33:12Z",
-      "updatedAt": "2026-12-21T09:25:13Z"
+      "updatedAt": "2026-12-22T09:28:03Z"
     },
     {
       "slug": "CopilotKit/CopilotKit",
@@ -256,10 +256,10 @@
       "owner": "CopilotKit",
       "name": "CopilotKit",
       "avatarUrl": "https://avatars.githubusercontent.com/u/131273140?v=4",
-      "stars": 39356,
-      "forks": 4920,
+      "stars": 39371,
+      "forks": 4922,
       "createdAt": "2023-06-19T04:08:31Z",
-      "updatedAt": "2026-12-21T08:19:01Z"
+      "updatedAt": "2026-12-22T08:27:29Z"
     },
     {
       "slug": "ComposioHQ/composio",
@@ -269,10 +269,10 @@
       "owner": "ComposioHQ",
       "name": "composio",
       "avatarUrl": "https://avatars.githubusercontent.com/u/128464815?v=4",
-      "stars": 31692,
-      "forks": 5053,
+      "stars": 31712,
+      "forks": 5057,
       "createdAt": "2024-02-23T13:58:27Z",
-      "updatedAt": "2026-12-21T08:57:05Z"
+      "updatedAt": "2026-12-22T07:48:32Z"
     },
     {
       "slug": "simstudioai/sim",
@@ -282,10 +282,10 @@
       "owner": "simstudioai",
       "name": "sim",
       "avatarUrl": "https://avatars.githubusercontent.com/u/199344406?v=4",
-      "stars": 30336,
-      "forks": 3963,
+      "stars": 30337,
+      "forks": 3962,
       "createdAt": "2025-01-05T22:47:49Z",
-      "updatedAt": "2026-12-21T07:48:52Z"
+      "updatedAt": "2026-12-22T07:24:31Z"
     },
     {
       "slug": "microsoft/semantic-kernel",
@@ -295,10 +295,10 @@
       "owner": "microsoft",
       "name": "semantic-kernel",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
-      "stars": 28899,
-      "forks": 4933,
+      "stars": 28903,
+      "forks": 4934,
       "createdAt": "2023-02-27T17:39:42Z",
-      "updatedAt": "2026-12-21T09:11:35Z"
+      "updatedAt": "2026-12-22T05:29:58Z"
     },
     {
       "slug": "deepset-ai/haystack",
@@ -308,10 +308,10 @@
       "owner": "deepset-ai",
       "name": "haystack",
       "avatarUrl": "https://avatars.githubusercontent.com/u/51827949?v=4",
-      "stars": 27292,
-      "forks": 3636,
+      "stars": 27298,
+      "forks": 3637,
       "createdAt": "2019-11-14T09:05:28Z",
-      "updatedAt": "2026-12-21T09:12:07Z"
+      "updatedAt": "2026-12-22T04:54:52Z"
     },
     {
       "slug": "a2aproject/A2A",
@@ -321,10 +321,10 @@
       "owner": "a2aproject",
       "name": "A2A",
       "avatarUrl": "https://avatars.githubusercontent.com/u/217270365?v=4",
-      "stars": 27028,
-      "forks": 2764,
+      "stars": 27044,
+      "forks": 2773,
       "createdAt": "2025-03-25T18:44:21Z",
-      "updatedAt": "2026-12-21T07:44:12Z"
+      "updatedAt": "2026-12-22T08:22:57Z"
     },
     {
       "slug": "promptfoo/promptfoo",
@@ -334,10 +334,10 @@
       "owner": "promptfoo",
       "name": "promptfoo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/137907881?v=4",
-      "stars": 28681,
-      "forks": 3089,
+      "stars": 28717,
+      "forks": 3101,
       "createdAt": "2023-04-28T15:48:49Z",
-      "updatedAt": "2026-12-21T09:06:26Z"
+      "updatedAt": "2026-12-22T08:45:13Z"
     },
     {
       "slug": "1Panel-dev/MaxKB",
@@ -347,10 +347,10 @@
       "owner": "1Panel-dev",
       "name": "MaxKB",
       "avatarUrl": "https://avatars.githubusercontent.com/u/109613420?v=4",
-      "stars": 23686,
-      "forks": 3305,
+      "stars": 23711,
+      "forks": 3313,
       "createdAt": "2023-09-14T02:05:12Z",
-      "updatedAt": "2026-12-21T07:43:06Z"
+      "updatedAt": "2026-12-22T09:19:51Z"
     },
     {
       "slug": "coze-dev/coze-studio",
@@ -360,10 +360,10 @@
       "owner": "coze-dev",
       "name": "coze-studio",
       "avatarUrl": "https://avatars.githubusercontent.com/u/157483752?v=4",
-      "stars": 21867,
-      "forks": 3147,
+      "stars": 21868,
+      "forks": 3146,
       "createdAt": "2025-06-26T02:19:21Z",
-      "updatedAt": "2026-12-21T03:47:25Z"
+      "updatedAt": "2026-12-22T09:09:45Z"
     },
     {
       "slug": "google/adk-python",
@@ -373,10 +373,10 @@
       "owner": "google",
       "name": "adk-python",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
-      "stars": 22764,
-      "forks": 4594,
+      "stars": 22781,
+      "forks": 4601,
       "createdAt": "2025-04-01T20:44:40Z",
-      "updatedAt": "2026-12-21T09:12:00Z"
+      "updatedAt": "2026-12-22T09:11:39Z"
     },
     {
       "slug": "camel-ai/owl",
@@ -386,10 +386,10 @@
       "owner": "camel-ai",
       "name": "owl",
       "avatarUrl": "https://avatars.githubusercontent.com/u/134388954?v=4",
-      "stars": 20206,
+      "stars": 20209,
       "forks": 2284,
       "createdAt": "2025-03-03T15:42:51Z",
-      "updatedAt": "2026-12-21T09:11:41Z"
+      "updatedAt": "2026-12-22T05:38:30Z"
     },
     {
       "slug": "TransformerOptimus/SuperAGI",
@@ -399,10 +399,10 @@
       "owner": "TransformerOptimus",
       "name": "SuperAGI",
       "avatarUrl": "https://avatars.githubusercontent.com/u/133493246?v=4",
-      "stars": 17765,
+      "stars": 17766,
       "forks": 2225,
       "createdAt": "2023-05-13T08:55:24Z",
-      "updatedAt": "2026-12-21T08:40:16Z"
+      "updatedAt": "2026-12-22T02:48:11Z"
     },
     {
       "slug": "camel-ai/camel",
@@ -412,10 +412,10 @@
       "owner": "camel-ai",
       "name": "camel",
       "avatarUrl": "https://avatars.githubusercontent.com/u/134388954?v=4",
-      "stars": 18148,
-      "forks": 2187,
+      "stars": 18153,
+      "forks": 2186,
       "createdAt": "2023-03-17T21:41:54Z",
-      "updatedAt": "2026-12-21T09:12:14Z"
+      "updatedAt": "2026-12-22T04:55:08Z"
     },
     {
       "slug": "dottxt-ai/outlines",
@@ -426,9 +426,9 @@
       "name": "outlines",
       "avatarUrl": "https://avatars.githubusercontent.com/u/142257755?v=4",
       "stars": 16066,
-      "forks": 935,
+      "forks": 937,
       "createdAt": "2023-03-17T16:01:18Z",
-      "updatedAt": "2026-12-21T00:19:19Z"
+      "updatedAt": "2026-12-22T07:07:36Z"
     },
     {
       "slug": "yc-software/qm",
@@ -438,10 +438,10 @@
       "owner": "yc-software",
       "name": "qm",
       "avatarUrl": "https://avatars.githubusercontent.com/u/153323858?v=4",
-      "stars": 16686,
-      "forks": 2067,
+      "stars": 16692,
+      "forks": 2069,
       "createdAt": "2026-07-29T20:03:08Z",
-      "updatedAt": "2026-12-21T08:52:56Z"
+      "updatedAt": "2026-12-22T06:58:00Z"
     },
     {
       "slug": "microsoft/agent-framework",
@@ -451,10 +451,10 @@
       "owner": "microsoft",
       "name": "agent-framework",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
-      "stars": 445,
-      "forks": 2713,
+      "stars": 452,
+      "forks": 2717,
       "createdAt": "2025-04-28T19:40:42Z",
-      "updatedAt": "2026-12-21T09:11:43Z"
+      "updatedAt": "2026-12-22T08:16:04Z"
     },
     {
       "slug": "Portkey-AI/gateway",
@@ -464,10 +464,10 @@
       "owner": "Portkey-AI",
       "name": "gateway",
       "avatarUrl": "https://avatars.githubusercontent.com/u/131141116?v=4",
-      "stars": 13536,
-      "forks": 1450,
+      "stars": 13542,
+      "forks": 1449,
       "createdAt": "2023-08-23T11:52:47Z",
-      "updatedAt": "2026-12-21T08:18:39Z"
+      "updatedAt": "2026-12-22T07:52:57Z"
     },
     {
       "slug": "The-Pocket/PocketFlow",
@@ -477,10 +477,10 @@
       "owner": "The-Pocket",
       "name": "PocketFlow",
       "avatarUrl": "https://avatars.githubusercontent.com/u/193350244?v=4",
-      "stars": 11442,
-      "forks": 1244,
+      "stars": 11448,
+      "forks": 1245,
       "createdAt": "2024-12-24T02:43:30Z",
-      "updatedAt": "2026-12-21T07:58:58Z"
+      "updatedAt": "2026-12-22T09:06:18Z"
     },
     {
       "slug": "OpenPipe/ART",
@@ -490,10 +490,10 @@
       "owner": "OpenPipe",
       "name": "ART",
       "avatarUrl": "https://avatars.githubusercontent.com/u/139012218?v=4",
-      "stars": 10956,
-      "forks": 1029,
+      "stars": 10959,
+      "forks": 1031,
       "createdAt": "2025-03-10T18:25:47Z",
-      "updatedAt": "2026-12-21T07:33:07Z"
+      "updatedAt": "2026-12-22T05:52:19Z"
     },
     {
       "slug": "lidge-jun/opencodex",
@@ -503,10 +503,10 @@
       "owner": "lidge-jun",
       "name": "opencodex",
       "avatarUrl": "https://avatars.githubusercontent.com/u/243035832?v=4",
-      "stars": 19157,
-      "forks": 1581,
+      "stars": 19172,
+      "forks": 1576,
       "createdAt": "2026-06-18T23:03:18Z",
-      "updatedAt": "2026-12-21T08:01:52Z"
+      "updatedAt": "2026-12-22T09:00:32Z"
     },
     {
       "slug": "langchain-ai/deepagents",
@@ -516,10 +516,10 @@
       "owner": "langchain-ai",
       "name": "deepagents",
       "avatarUrl": "https://avatars.githubusercontent.com/u/126733545?v=4",
-      "stars": 32131,
-      "forks": 4579,
+      "stars": 32150,
+      "forks": 4578,
       "createdAt": "2025-07-27T23:07:53Z",
-      "updatedAt": "2026-12-21T09:19:01Z"
+      "updatedAt": "2026-12-22T08:45:23Z"
     },
     {
       "slug": "decolua/9router",
@@ -529,10 +529,10 @@
       "owner": "decolua",
       "name": "9router",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8282593?v=4",
-      "stars": 33586,
-      "forks": 6546,
+      "stars": 33611,
+      "forks": 6551,
       "createdAt": "2026-01-05T02:59:30Z",
-      "updatedAt": "2026-12-21T08:37:49Z"
+      "updatedAt": "2026-12-22T09:19:06Z"
     },
     {
       "slug": "openai/openai-agents-python",
@@ -542,10 +542,10 @@
       "owner": "openai",
       "name": "openai-agents-python",
       "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
-      "stars": 31443,
-      "forks": 5288,
+      "stars": 31477,
+      "forks": 5302,
       "createdAt": "2025-03-11T03:42:36Z",
-      "updatedAt": "2026-12-21T09:28:33Z"
+      "updatedAt": "2026-12-22T09:19:23Z"
     },
     {
       "slug": "VectifyAI/PageIndex",
@@ -555,10 +555,10 @@
       "owner": "VectifyAI",
       "name": "PageIndex",
       "avatarUrl": "https://avatars.githubusercontent.com/u/133959746?v=4",
-      "stars": 41409,
-      "forks": 3556,
+      "stars": 41413,
+      "forks": 3558,
       "createdAt": "2025-04-01T10:53:54Z",
-      "updatedAt": "2026-12-21T08:07:39Z"
+      "updatedAt": "2026-12-22T09:03:03Z"
     },
     {
       "slug": "PrefectHQ/fastmcp",
@@ -568,10 +568,10 @@
       "owner": "PrefectHQ",
       "name": "fastmcp",
       "avatarUrl": "https://avatars.githubusercontent.com/u/39270919?v=4",
-      "stars": 29071,
-      "forks": 2777,
+      "stars": 29079,
+      "forks": 2784,
       "createdAt": "2024-11-30T01:47:40Z",
-      "updatedAt": "2026-12-21T05:24:30Z"
+      "updatedAt": "2026-12-22T09:13:07Z"
     },
     {
       "slug": "HKUDS/LightRAG",
@@ -581,10 +581,10 @@
       "owner": "HKUDS",
       "name": "LightRAG",
       "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
-      "stars": 41250,
-      "forks": 5941,
+      "stars": 41262,
+      "forks": 5945,
       "createdAt": "2024-10-02T11:57:54Z",
-      "updatedAt": "2026-12-21T09:20:47Z"
+      "updatedAt": "2026-12-22T08:03:38Z"
     },
     {
       "slug": "wang2122/sprix-sage-router",
@@ -594,10 +594,10 @@
       "owner": "wang2122",
       "name": "sprix-sage-router",
       "avatarUrl": "https://avatars.githubusercontent.com/u/78741078?v=4",
-      "stars": 1705,
+      "stars": 1700,
       "forks": 117,
       "createdAt": "2026-08-18T04:08:11Z",
-      "updatedAt": "2026-12-19T02:30:01Z"
+      "updatedAt": "2026-12-22T08:42:27Z"
     },
     {
       "slug": "toon-format/toon",
@@ -608,9 +608,9 @@
       "name": "toon",
       "avatarUrl": "https://avatars.githubusercontent.com/u/241380424?v=4",
       "stars": 25741,
-      "forks": 1131,
+      "forks": 1130,
       "createdAt": "2025-10-22T18:17:32Z",
-      "updatedAt": "2026-12-21T04:14:23Z"
+      "updatedAt": "2026-12-22T01:48:13Z"
     },
     {
       "slug": "corsairdev/corsair",
@@ -620,10 +620,10 @@
       "owner": "corsairdev",
       "name": "corsair",
       "avatarUrl": "https://avatars.githubusercontent.com/u/238079011?v=4",
-      "stars": 15565,
+      "stars": 15564,
       "forks": 761,
       "createdAt": "2025-10-14T18:50:32Z",
-      "updatedAt": "2026-12-20T19:17:35Z"
+      "updatedAt": "2026-12-22T09:10:22Z"
     },
     {
       "slug": "omnigent-ai/omnigent",
@@ -633,10 +633,10 @@
       "owner": "omnigent-ai",
       "name": "omnigent",
       "avatarUrl": "https://avatars.githubusercontent.com/u/292215228?v=4",
-      "stars": 11881,
-      "forks": 2039,
+      "stars": 11892,
+      "forks": 2042,
       "createdAt": "2026-06-11T12:18:13Z",
-      "updatedAt": "2026-12-21T09:32:00Z"
+      "updatedAt": "2026-12-22T08:53:56Z"
     },
     {
       "slug": "Tencent/WeKnora",
@@ -646,10 +646,10 @@
       "owner": "Tencent",
       "name": "WeKnora",
       "avatarUrl": "https://avatars.githubusercontent.com/u/18461506?v=4",
-      "stars": 39771,
-      "forks": 5713,
+      "stars": 39828,
+      "forks": 5723,
       "createdAt": "2025-07-22T08:01:23Z",
-      "updatedAt": "2026-12-21T09:26:31Z"
+      "updatedAt": "2026-12-22T09:23:19Z"
     },
     {
       "slug": "rocketride-org/rocketride-server",
@@ -659,10 +659,10 @@
       "owner": "rocketride-org",
       "name": "rocketride-server",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258325502?v=4",
-      "stars": 19827,
-      "forks": 8532,
+      "stars": 19818,
+      "forks": 8529,
       "createdAt": "2026-02-11T17:02:53Z",
-      "updatedAt": "2026-12-21T07:29:08Z"
+      "updatedAt": "2026-12-22T07:08:11Z"
     },
     {
       "slug": "Human-Agent-Society/reef",
@@ -672,10 +672,10 @@
       "owner": "Human-Agent-Society",
       "name": "reef",
       "avatarUrl": "https://avatars.githubusercontent.com/u/268553699?v=4",
-      "stars": 7617,
-      "forks": 753,
+      "stars": 7620,
+      "forks": 754,
       "createdAt": "2026-08-31T01:39:18Z",
-      "updatedAt": "2026-12-21T09:05:04Z"
+      "updatedAt": "2026-12-22T08:22:20Z"
     },
     {
       "slug": "yetone/magpie",
@@ -685,10 +685,10 @@
       "owner": "yetone",
       "name": "magpie",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1206493?v=4",
-      "stars": 50910,
-      "forks": 4832,
+      "stars": 51240,
+      "forks": 4864,
       "createdAt": "2026-09-23T16:22:35Z",
-      "updatedAt": "2026-12-21T09:32:04Z"
+      "updatedAt": "2026-12-22T09:28:06Z"
     },
     {
       "slug": "KKKKhazix/AIHOT",
@@ -698,10 +698,10 @@
       "owner": "KKKKhazix",
       "name": "AIHOT",
       "avatarUrl": "https://avatars.githubusercontent.com/u/239590580?v=4",
-      "stars": 12392,
-      "forks": 2830,
+      "stars": 12429,
+      "forks": 2837,
       "createdAt": "2026-09-28T23:40:05Z",
-      "updatedAt": "2026-12-21T08:54:15Z"
+      "updatedAt": "2026-12-22T09:04:19Z"
     },
     {
       "slug": "OrchestratorInc/agent-orchestrator",
@@ -711,10 +711,10 @@
       "owner": "OrchestratorInc",
       "name": "agent-orchestrator",
       "avatarUrl": "https://avatars.githubusercontent.com/u/310302959?v=4",
-      "stars": 16055,
-      "forks": 2184,
+      "stars": 16090,
+      "forks": 2186,
       "createdAt": "2026-02-13T09:52:36Z",
-      "updatedAt": "2026-12-21T08:48:00Z"
+      "updatedAt": "2026-12-22T08:49:58Z"
     },
     {
       "slug": "paperclipai/paperclip",
@@ -724,10 +724,10 @@
       "owner": "paperclipai",
       "name": "paperclip",
       "avatarUrl": "https://avatars.githubusercontent.com/u/264498616?v=4",
-      "stars": 123409,
-      "forks": 20608,
+      "stars": 123627,
+      "forks": 20647,
       "createdAt": "2026-03-02T15:01:51Z",
-      "updatedAt": "2026-12-21T09:29:15Z"
+      "updatedAt": "2026-12-22T09:19:38Z"
     },
     {
       "slug": "alvinunreal/oh-my-opencode-slim",
@@ -737,10 +737,10 @@
       "owner": "alvinunreal",
       "name": "oh-my-opencode-slim",
       "avatarUrl": "https://avatars.githubusercontent.com/u/204474669?v=4",
-      "stars": 10620,
+      "stars": 10625,
       "forks": 639,
       "createdAt": "2026-01-15T18:45:08Z",
-      "updatedAt": "2026-12-21T07:45:34Z"
+      "updatedAt": "2026-12-22T09:05:23Z"
     },
     {
       "slug": "N1nEmAn/sapper-v2",
@@ -750,10 +750,10 @@
       "owner": "N1nEmAn",
       "name": "sapper-v2",
       "avatarUrl": "https://avatars.githubusercontent.com/u/118088443?v=4",
-      "stars": 3133,
-      "forks": 1496,
+      "stars": 3143,
+      "forks": 1497,
       "createdAt": "2026-10-30T15:12:35Z",
-      "updatedAt": "2026-12-21T08:08:40Z"
+      "updatedAt": "2026-12-22T08:05:13Z"
     },
     {
       "slug": "Sandflow-ai/sand3d",
@@ -763,10 +763,10 @@
       "owner": "Sandflow-ai",
       "name": "sand3d",
       "avatarUrl": "https://avatars.githubusercontent.com/u/335944997?v=4",
-      "stars": 2811,
-      "forks": 293,
+      "stars": 2830,
+      "forks": 294,
       "createdAt": "2026-11-03T08:23:03Z",
-      "updatedAt": "2026-12-21T08:16:26Z"
+      "updatedAt": "2026-12-22T09:04:19Z"
     },
     {
       "slug": "microsoft/TokenEconomizer",
@@ -776,10 +776,10 @@
       "owner": "microsoft",
       "name": "TokenEconomizer",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
-      "stars": 9554,
-      "forks": 697,
+      "stars": 9594,
+      "forks": 700,
       "createdAt": "2026-10-13T04:16:50Z",
-      "updatedAt": "2026-12-21T09:27:52Z"
+      "updatedAt": "2026-12-22T08:11:26Z"
     },
     {
       "slug": "mdiri-ai/SoduWork",
@@ -789,10 +789,10 @@
       "owner": "mdiri-ai",
       "name": "SoduWork",
       "avatarUrl": "https://avatars.githubusercontent.com/u/342439292?v=4",
-      "stars": 10435,
-      "forks": 1053,
+      "stars": 10436,
+      "forks": 1054,
       "createdAt": "2026-10-29T02:43:14Z",
-      "updatedAt": "2026-12-21T06:08:46Z"
+      "updatedAt": "2026-12-22T09:06:59Z"
     },
     {
       "slug": "FailproofAI/failproofai",
@@ -802,10 +802,10 @@
       "owner": "FailproofAI",
       "name": "failproofai",
       "avatarUrl": "https://avatars.githubusercontent.com/u/206499013?v=4",
-      "stars": 10571,
+      "stars": 10569,
       "forks": 594,
       "createdAt": "2026-04-06T01:56:39Z",
-      "updatedAt": "2026-12-21T07:13:56Z"
+      "updatedAt": "2026-12-22T08:19:47Z"
     },
     {
       "slug": "expo/exact",
@@ -815,10 +815,10 @@
       "owner": "expo",
       "name": "exact",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12504344?v=4",
-      "stars": 6365,
-      "forks": 253,
+      "stars": 6383,
+      "forks": 256,
       "createdAt": "2026-11-02T01:29:01Z",
-      "updatedAt": "2026-12-21T09:26:07Z"
+      "updatedAt": "2026-12-22T08:50:29Z"
     },
     {
       "slug": "nexu-io/opengame",
@@ -828,10 +828,10 @@
       "owner": "nexu-io",
       "name": "opengame",
       "avatarUrl": "https://avatars.githubusercontent.com/u/263625318?v=4",
-      "stars": 7356,
-      "forks": 1111,
+      "stars": 7441,
+      "forks": 1124,
       "createdAt": "2026-11-25T10:35:45Z",
-      "updatedAt": "2026-12-21T09:27:13Z"
+      "updatedAt": "2026-12-22T09:22:29Z"
     },
     {
       "slug": "superdesigndev/treg",
@@ -841,10 +841,10 @@
       "owner": "superdesigndev",
       "name": "treg",
       "avatarUrl": "https://avatars.githubusercontent.com/u/217153862?v=4",
-      "stars": 11178,
-      "forks": 1318,
+      "stars": 11214,
+      "forks": 1328,
       "createdAt": "2026-07-15T13:38:07Z",
-      "updatedAt": "2026-12-21T09:18:42Z"
+      "updatedAt": "2026-12-22T09:08:09Z"
     },
     {
       "slug": "warpdotdev/open-factory-spec",
@@ -854,10 +854,10 @@
       "owner": "warpdotdev",
       "name": "open-factory-spec",
       "avatarUrl": "https://avatars.githubusercontent.com/u/71840468?v=4",
-      "stars": 1738,
-      "forks": 131,
+      "stars": 1768,
+      "forks": 134,
       "createdAt": "2026-12-09T22:12:08Z",
-      "updatedAt": "2026-12-21T09:17:09Z"
+      "updatedAt": "2026-12-22T07:00:43Z"
     },
     {
       "slug": "future-agi/omega",
@@ -867,10 +867,10 @@
       "owner": "future-agi",
       "name": "omega",
       "avatarUrl": "https://avatars.githubusercontent.com/u/147392366?v=4",
-      "stars": 2548,
+      "stars": 2696,
       "forks": 90,
       "createdAt": "2026-12-10T07:24:56Z",
-      "updatedAt": "2026-12-21T09:26:08Z"
+      "updatedAt": "2026-12-22T09:19:08Z"
     }
   ]
 }
